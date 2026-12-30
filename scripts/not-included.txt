@@ -1,0 +1,5 @@
+# Upstream skills we don't carry yet. The check flags pointers to them.
+# Remove a name here when you add that skill.
+marketing-council
+revops
+reverse-engineer-marketing

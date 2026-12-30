@@ -1,0 +1,119 @@
+# Company and product names that shouldn't appear in a skill.
+# Skills describe the kind of tool. Companies can have a profile in services/.
+#
+# Every company in services/ has to be listed here, under the same category.
+# Capitals don't matter. Add "(also a word)" when the name is an ordinary word,
+# so that "a plausible reason" passes and "Plausible" doesn't.
+
+## Advertising tools
+AdPlug
+
+## Agencies and training
+Coding for Marketers (also a word)
+Conversion Factory
+Swipe Files (also a word)
+
+## AI marketing assistants
+Magister
+
+## AI search tracking
+Omnia
+Otterly
+OtterlyAI
+Peec
+Peec AI
+Profound (also a word)
+
+## AI writing tools
+GPTHuman
+Textero
+Walter Writes
+Walter Writes AI
+
+## All-in-one marketing platforms
+AXL
+
+## Audience and market research
+Similarweb
+SparkToro
+
+## Communities and courses
+Skool
+
+## Contact data and outreach
+Apollo
+Clay (also a word)
+Hunter (also a word)
+lemlist
+RocketReach
+
+## Content optimization
+Clearscope
+Surfer (also a word)
+Surfer SEO
+
+## Conversion tracking
+Converly
+ConversionKit
+
+## Email verification
+Truelist
+
+## Landing pages and websites
+Ploy (also a word)
+Ploybook
+Ploybooks
+PloyDB
+
+## Link marketplaces
+Adsy
+collaborator.pro
+LinkDR
+Serpzilla
+WhitePress
+
+## Marketing data and reporting
+Graphed (also a word)
+Supermetrics
+
+## Press and media
+Business Wire
+Cision
+EIN Presswire
+Meltwater (also a word)
+Muck Rack
+PR Newswire
+
+## Search and web data
+AIsa
+Apify
+DataForSEO
+Exa
+Firecrawl
+Manifold (also a word)
+Manifold MCP
+
+## SEO tools
+Ahrefs
+Conductor (also a word)
+ContentKing
+Majestic (also a word)
+Moz
+Screaming Frog
+SE Ranking
+Semrush
+SEOmator
+Sitebulb
+SpyFu
+
+## Video and images
+Remotion
+
+## Web and product analytics
+Matomo
+Plausible (also a word)
+PostHog
+Umami
+
+## Webinars and events
+Livestorm

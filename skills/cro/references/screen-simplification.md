@@ -1,0 +1,41 @@
+# Screen Simplification
+
+Use this when the user asks to simplify an existing page, hero or form, or says it feels busy or cluttered. It adds two checks to the CRO analysis: a three answers test, and counts that make "simpler" checkable. For rewriting the copy itself, use **copywriting** (including the swap test for headlines) and **copy-editing** (what to put in place of vague words).
+
+## Three Answers Test
+
+From the screen alone, without anything the visitor saw before it, answer:
+
+1. **What is it?**
+2. **What do I get?**
+3. **Where do I act?**
+
+Quote the words on the screen that give each answer. A missing or vague answer is the first gap to fix, before any cutting. Run the test on the original and on the rewrite: the rewrite must answer all three.
+
+## Count Before and After
+
+Count both versions the same way and report the rewrite with the counts.
+
+| Count | What to include |
+|---|---|
+| Words on screen | Every visible word: headline, body, button and link labels, form placeholders, words inside images. Leave out logos. |
+| Filled buttons | Solid, high-contrast buttons. A screen with one job usually needs one. |
+| Other exits | Everything else a visitor can click or tap: navigation items, secondary buttons, text links, social icons. |
+| Steps before the result | Screens, form steps or clicks between arriving and getting what the screen promised (the download, the answer, the finished order). |
+
+Report it as a table:
+
+| | Before | After |
+|---|---|---|
+| Words on screen | 64 | 29 |
+| Filled buttons | 3 | 1 |
+| Other exits | 11 | 4 |
+| Steps before the result | 4 | 2 |
+
+The counts make a rewrite checkable. They are not a quota, and there is no fixed word target. Cut what does not help a visitor answer the three questions. Keep facts, prices, warnings and required disclosures even when they cost words, and if a count goes up (a missing price added, say), say why.
+
+## Run the Counts
+
+Save the visible text of each version as plain text and count the words with any word counter, such as `wc -w before.txt after.txt`. Count buttons, exits and steps yourself from the screen, because plain text does not show which lines are buttons.
+
+Then read the after version once more for jargon, self-praise and weak button labels ("Submit", "Learn more" and the like). Replace a vague word with the fact it stood for, not with a synonym.
